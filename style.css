@@ -1,0 +1,21 @@
+:root { --brand: #d23c14; --text: #191f28; --text2: #4e5968; --line: #e5e8eb; --bg: #ffffff; --fill: #f6f7f9; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif; word-break: keep-all; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+header img { width: 52px; height: 52px; border-radius: 12px; }
+header a { color: inherit; text-decoration: none; font-weight: 700; font-size: 20px; }
+h1 { font-size: 26px; line-height: 1.35; margin: 0 0 8px; }
+h2 { font-size: 19px; margin: 36px 0 10px; padding-top: 4px; }
+h3 { font-size: 16px; margin: 20px 0 6px; }
+p, li { color: var(--text2); }
+ul { padding-left: 20px; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0 4px; font-size: 14px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; color: var(--text2); }
+th { background: var(--fill); color: var(--text); font-weight: 600; }
+.lead { font-size: 17px; }
+.card { background: var(--fill); border-radius: 14px; padding: 16px 18px; margin: 16px 0; }
+.mail { color: var(--brand); font-weight: 700; }
+nav { display: flex; gap: 16px; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; }
+nav a { color: var(--text2); }
+.date { font-size: 14px; color: var(--text2); }
